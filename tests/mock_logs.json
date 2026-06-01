@@ -1,0 +1,12 @@
+[
+  {
+    "connector_id": "stripe_connector",
+    "error_message": "401 Unauthorized: Access token expired. Please refresh your credentials.",
+    "timestamp": "2025-06-01T10:00:00Z"
+  },
+  {
+    "connector_id": "salesforce_connector",
+    "error_message": "ETIMEDOUT: Connection to the host failed after 30 seconds. Retrying...",
+    "timestamp": "2025-06-01T10:05:00Z"
+  }
+]
