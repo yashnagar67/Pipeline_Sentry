@@ -1,0 +1,21 @@
+.gcloudignore
+.git
+.gitignore
+
+# Ignore large executables
+ngrok.exe
+.ngrok.exe.old
+
+# Ignore large node/python folders
+node_modules/
+.adk/
+__pycache__/
+venv/
+.venv/
+
+# Ignore local config files
+.env
+sentry/.env
+agents/.env
+Workspace_token.json
+active_incidents.json

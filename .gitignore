@@ -36,3 +36,16 @@ ENV/
 
 # Project specific
 tests/mock_error.json
+active_incidents.json
+Workspace_token.json
+agents/tools.py
+test_glc.py
+manual_fivetran_uopodateing_token.py
+ngrok.exe
+.ngrok.exe.old
+node_modules/
+.adk/
+sentryai/
+fivetran_docs.md
+agent1.py
+Rag_corpus.py
