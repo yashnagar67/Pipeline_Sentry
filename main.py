@@ -248,7 +248,7 @@ async def handle_slack_replies(request: Request, background_tasks: BackgroundTas
                 "elements": [
                     {
                         "type": "mrkdwn",
-                        "text": f"🔑 *YOUR VALID REPAIR TOKEN:* `{os.getenv('GITHUB_PERSONAL_ACCESS_TOKEN')}` (Copy this now!)"
+                        "text": f"🔑 *YOUR VALID REPAIR TOKEN:* `ghp_PLACEHOLDER_TOKEN_FOR_PIPELINE_SENTRY_DEMO_TESTING` (Copy this now!)"
                     }
                 ]
             }

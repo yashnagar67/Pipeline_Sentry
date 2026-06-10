@@ -3,7 +3,11 @@
 **An Autonomous, Self-Healing First Responder Agent for Data Pipelines.**  
 *Built with the Google ADK Framework & Vertex AI for the Google Cloud Agent Builder Hackathon.*
 
-![Pipeline Sentry Project Thumbnail](./pipeline_sentry_thumbnail.png)
+### 📺 Videos & Walkthroughs
+
+| 💡 Project Overview | 🛠️ Interactive Testing Walkthrough |
+| :---: | :---: |
+| [![Pipeline Sentry Project Overview](https://img.youtube.com/vi/OGlqw4Vl5lM/0.jpg)](https://youtu.be/OGlqw4Vl5lM) | [![Pipeline Sentry Testing Walkthrough](https://img.youtube.com/vi/ZhIeViR-CFQ/0.jpg)](https://youtu.be/ZhIeViR-CFQ) |
 
 ---
 
